@@ -3,21 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kazi Md. Abdullah , Marketer, Youth Leader &amp; Social Entrepreneur</title>
-  <meta name="description" content="Personal portfolio of Kazi Md. Abdullah , BBA in Marketing, youth leadership facilitator, two-time BYLC Scale Up Fund winner, and social venture co-founder." />
-
-  <script>
-    (() => {
-      try {
-        const savedTheme = localStorage.getItem('portfolio-theme');
-        document.documentElement.dataset.theme = savedTheme || 'light';
-      } catch {
-        document.documentElement.dataset.theme = 'light';
-      }
-    })();
+  <title>Kazi Md. Abdullah | MSc Marketing Student | Marketing, Business &amp; Technology</title>
+  <meta name="description" content="The personal portfolio of Kazi Md. Abdullah, MSc in Marketing student at IIUM, with a BBA in Marketing, a postgraduate diploma in Marketing and Branding Management, and experience across campaigns, youth leadership and social-impact ventures." />
+  <meta name="author" content="Kazi Md. Abdullah" />
+  <meta name="theme-color" content="#FFF8EE" />
+  <meta name="color-scheme" content="light" />
+  <link rel="canonical" href="https://kmabdullah211.github.io/" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kazi Md. Abdullah | Marketing, Business &amp; Technology" />
+  <meta property="og:description" content="MSc in Marketing student at IIUM with experience in marketing campaigns, youth leadership and social-impact ventures." />
+  <meta property="og:url" content="https://kmabdullah211.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kazi Md. Abdullah",
+    "url": "https://kmabdullah211.github.io/",
+    "email": "mailto:kmabdullah211@gmail.com",
+    "sameAs": ["https://www.linkedin.com/in/kmabdullah211/"],
+    "description": "MSc in Marketing student at the International Islamic University Malaysia, with experience in marketing, youth leadership and social-impact initiatives."
+  }
   </script>
 
-  <!-- Google Fonts: Plus Jakarta Sans (headings) + DM Sans (body text) -->
+<!-- Google Fonts: Plus Jakarta Sans (headings) + DM Sans (body text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -44,12 +56,6 @@
       --nav-bg:    rgba(255, 248, 238, 0.94);
       --sand-surface: rgba(243, 228, 206, 0.9);
       --overlay:   rgba(47, 33, 27, 0.9);
-      --preview-bg: #dedbd5;
-      --preview-surface: #fffdf8;
-      --preview-border: #e7d7c4;
-      --preview-button-border: #d7c5b2;
-      --preview-ink: #332820;
-      --preview-contrast: #fffdf8;
 
       /* Fonts & spacing helpers */
       --font-head: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -59,27 +65,6 @@
       --max-w: 1120px;
     }
 
-    html[data-theme="dark"] {
-      color-scheme: dark;
-      --cream: #211b18;
-      --sand: #30241f;
-      --sun: #d77a50;
-      --cocoa: #f5e8d5;
-      --line: rgba(245, 232, 213, 0.16);
-      --muted: rgba(245, 232, 213, 0.72);
-      --sun-soft: rgba(215, 122, 80, 0.18);
-      --shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
-      --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.34);
-      --nav-bg: rgba(33, 27, 24, 0.94);
-      --sand-surface: rgba(48, 36, 31, 0.92);
-      --overlay: rgba(10, 8, 7, 0.88);
-      --preview-bg: #171311;
-      --preview-surface: #271f1b;
-      --preview-border: #4a382f;
-      --preview-button-border: #6b5042;
-      --preview-ink: #f5e8d5;
-      --preview-contrast: #211b18;
-    }
 
     /* Reset: tells the browser to measure boxes neatly */
     *, *::before, *::after {
@@ -108,10 +93,6 @@
       --ambient-dot-soft: rgba(47, 33, 27, 0.13);
     }
 
-    html[data-theme="dark"] {
-      --ambient-dot: rgba(227, 164, 107, 0.3);
-      --ambient-dot-soft: rgba(245, 232, 213, 0.16);
-    }
 
     .ambient-bg {
       position: fixed;
@@ -272,6 +253,23 @@
     :focus-visible {
       outline: 3px solid var(--sun);
       outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 1000;
+      transform: translateY(-160%);
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--cocoa);
+      color: var(--cream);
+      font-weight: 700;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
     }
 
     /* ---------- TOP NAVIGATION BAR ---------- */
@@ -436,24 +434,28 @@
 
     .photo-frame {
       position: relative;
-      width: min(320px, 100%);
-      aspect-ratio: 4 / 5;
-      border-radius: 36px;
-      background-color: var(--sun);
-      padding: 10px;
+      width: min(330px, 100%);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--sun), var(--sand));
+      padding: 9px;
       box-shadow: var(--shadow-lg);
-      transform: rotate(2deg);
-      transition: transform 0.3s ease;
+      isolation: isolate;
     }
 
-    .photo-frame:hover {
-      transform: rotate(0deg);
+    .photo-frame::before {
+      content: "";
+      position: absolute;
+      inset: -15px;
+      z-index: -1;
+      border: 1px solid var(--line);
+      border-radius: 50%;
     }
 
     .photo-inner {
       width: 100%;
       height: 100%;
-      border-radius: 28px;
+      border-radius: 50%;
       overflow: hidden;
       background-color: var(--sand);
       position: relative;
@@ -463,7 +465,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center top;
+      object-position: center 24%;
     }
 
     /* Automatic fallback if images/profile.jpg is not placed yet */
@@ -484,38 +486,31 @@
       display: flex;
     }
 
-    .photo-fallback .initials {
-      width: 84px;
-      height: 84px;
-      border-radius: 50%;
-      background-color: var(--sun);
-      color: var(--cream);
-      display: grid;
-      place-items: center;
-      font-family: var(--font-head);
-      font-size: 2rem;
-      font-weight: 800;
+    .photo-fallback .portrait-placeholder {
+      width: 76px;
+      height: 76px;
       margin-bottom: 14px;
+      color: var(--sun);
     }
 
-    .photo-fallback small {
-      color: var(--muted);
-      font-size: 0.82rem;
-      margin-top: 6px;
+    .photo-fallback strong {
+      font-family: var(--font-head);
+      font-size: 1rem;
     }
 
     .photo-badge {
       position: absolute;
-      bottom: -14px;
-      left: -14px;
+      bottom: 16px;
+      left: -18px;
+      max-width: 190px;
       background-color: var(--cocoa);
       color: var(--cream);
-      padding: 10px 16px;
-      border-radius: 16px;
-      font-size: 0.84rem;
+      padding: 10px 15px;
+      border-radius: 14px;
+      font-size: 0.8rem;
+      line-height: 1.35;
       font-weight: 700;
       box-shadow: var(--shadow);
-      transform: rotate(-2deg);
     }
 
     /* ---------- IMPACT STATS STRIP ---------- */
@@ -880,34 +875,31 @@
       object-fit: cover;
     }
 
-    /* Graceful warm placeholder shown automatically when a photo file isn't added yet */
-    .proof-item.is-missing {
-      border-style: dashed;
-      border-color: rgba(184, 77, 36, 0.45);
+    .proof-empty {
+      grid-column: 1 / -1;
       display: flex;
-      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      padding: 8px;
-      text-align: center;
-    }
-
-    .proof-item.is-missing img {
-      display: none;
-    }
-
-    .proof-item.is-missing::before {
-      content: "📷";
-      font-size: 1.1rem;
-      margin-bottom: 4px;
-    }
-
-    .proof-item.is-missing::after {
-      content: attr(data-label);
-      font-size: 0.7rem;
+      gap: 12px;
+      min-height: 72px;
+      padding: 16px 18px;
+      border: 1px dashed rgba(184, 77, 36, 0.38);
+      border-radius: var(--radius-sm);
+      background: var(--sun-soft);
+      color: var(--muted);
+      font-size: 0.9rem;
       font-weight: 600;
-      line-height: 1.25;
-      color: var(--cocoa);
+    }
+
+    .proof-empty-mark {
+      display: grid;
+      place-items: center;
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--sand);
+      color: var(--sun);
+      font-size: 1.1rem;
     }
 
     /* ---------- EDUCATION, SKILLS & LANGUAGES ---------- */
@@ -1218,7 +1210,8 @@
       }
 
       .stats-grid,
-      .pillars-grid {
+      .pillars-grid,
+      .interest-grid {
         grid-template-columns: repeat(2, 1fr);
       }
 
@@ -1290,8 +1283,18 @@
 
     @media (max-width: 480px) {
       .stats-grid,
-      .pillars-grid {
+      .pillars-grid,
+      .interest-grid {
         grid-template-columns: 1fr;
+      }
+
+      .photo-frame {
+        width: min(280px, 78vw);
+      }
+
+      .photo-badge {
+        left: -8px;
+        bottom: 8px;
       }
 
       .nav-inner {
@@ -1328,6 +1331,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <!-- =====================================================================
        ROOM 2: HTML (THE WALLS, FURNITURE & YOUR REAL STORY)
        Everything inside <body> is WHAT visitors see on the page.
@@ -1354,15 +1358,15 @@
         <span>Kazi Md. Abdullah</span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">☰</button>
 
-      <nav>
+      <nav aria-label="Primary navigation">
         <ul class="nav-links" id="navLinks">
           <li><a href="#about">About</a></li>
           <li><a href="#focus">What I Do</a></li>
           <li><a href="#works">My Works</a></li>
           <li><a href="#education">Education</a></li>
-          <li><a href="#references">Mentors</a></li>
+          <li><a href="#interests">Interests</a></li>
         </ul>
       </nav>
 
@@ -1372,7 +1376,7 @@
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <!-- 1. HERO SECTION (Inspired by Jubaer's bold identity intro) -->
     <section class="hero">
       <div class="container hero-grid">
@@ -1380,37 +1384,38 @@
           <!-- Update this "What's New?" line whenever you hit a new milestone! -->
           <div class="news-pill">
             <span>What's New</span>
-            2× BYLC Scale Up Fund Winner • Preparing for Master's in Malaysia
+            MSc in Marketing student • IIUM, Malaysia
           </div>
 
           <h1>This is <br /><span class="accent">Kazi Md. Abdullah</span></h1>
 
           <p class="hero-sub">
-            BBA in Marketing graduate, leadership facilitator, and social venture co-founder turning campaigns, communities, and ideas into real-world change.
+            MSc in Marketing student at the International Islamic University Malaysia (IIUM), with a BBA in Marketing and practical experience across campaigns, brand communication, youth leadership and social-impact initiatives. I'm interested in how marketing, business and technology can solve real problems.
           </p>
 
           <div class="hero-actions">
             <a href="#works" class="btn btn-primary">Explore My Work &amp; Proofs →</a>
-            <a href="files/Kazi_Abdullah_CV.pdf" class="btn btn-outline" download target="_blank" rel="noopener">Download CV ↓</a>
-<a href="files/Kazi_Abdullah_Resume.pdf" class="btn btn-outline" download target="_blank" rel="noopener">Download Resume ↓</a>
             <a href="#contact" class="btn btn-outline">Connect With Me</a>
           </div>
 
-          <p class="hero-meta">📍 Based in Chattogram, Bangladesh &nbsp;•&nbsp; Open to collaborations &amp; global opportunities</p>
+          <p class="hero-meta">📍 Currently based in Gombak, Malaysia &nbsp;•&nbsp; Open to meaningful collaborations</p>
         </div>
 
         <!-- PROFILE PHOTO SLOT: Drop your headshot into images/profile.jpg -->
         <div class="hero-photo-wrap">
           <div class="photo-frame">
             <div class="photo-inner">
-              <img id="profileImg" src="images/profile.jpg" alt="Portrait of Kazi Md. Abdullah" />
+              <img id="profileImg" src="images/profile.jpg" alt="Portrait of Kazi Md. Abdullah" decoding="async" fetchpriority="high" />
               <div id="profileFallback" class="photo-fallback" aria-hidden="true">
-                <div class="initials">KA</div>
-                <strong>Your photo goes here!</strong>
-                <small>Save your headshot as <code>images/profile.jpg</code></small>
+                <svg class="portrait-placeholder" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+                  <circle cx="48" cy="31" r="17" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M15 83c4-18 17-28 33-28s29 10 33 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M8 48a40 40 0 0 1 80 0" stroke="currentColor" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="3 5"/>
+                </svg>
+                <strong>Portrait coming soon</strong>
               </div>
             </div>
-            <div class="photo-badge">🏆 Tk 100,000 in Grants Won</div>
+            <div class="photo-badge">🏆 Two BYLC Scale Up Fund awards</div>
           </div>
         </div>
       </div>
@@ -1428,7 +1433,7 @@
           <span>Targeted Applicants Reached</span>
         </div>
         <div class="stat">
-          <strong>Tk 100K</strong>
+          <strong>BDT 100K</strong>
           <span>BYLC Grant Funding Secured</span>
         </div>
         <div class="stat">
@@ -1460,21 +1465,19 @@
           <h2>Building brands, empowering youth, and always learning what's next.</h2>
 
           <p>
-            This is <strong>Kazi Md. Abdullah</strong>, as a running M.Sc. in Marketing student along with a BBA(Marketing) Graduate I, Kazi Md. Abdullah have been plodded on to various marketing concepts and strategies on to make precedence impacts in the Marketing and Sales platforms.
-
-I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Communication, Client service, Brand Awareness, Customer Engagement, Talent and so forth experiences through my Internships, Part-time Jobs, Trainee program and Volunteer works. I want to entrust my skills and experiences for my passionate career in the very Marketing and Sales. Apart from these, I have been with many more extra curricular activities and social works as well during my undergrad journey.
+            I'm a marketing graduate and MSc in Marketing student at the International Islamic University Malaysia (IIUM). My experience spans campaign promotion, brand communication, outreach, client engagement, career development and youth leadership.
           </p>
           <p>
-            Over the years, I've worked across promotional campaigns, brand awareness, content writing, B2B client outreach, social media growth, and career counseling,always aiming to turn attention into meaningful trust.
+            I enjoy understanding people, identifying practical opportunities and turning ideas into clear, useful experiences. Across internships, programme delivery and volunteer roles, I've learned the value of thoughtful communication, collaboration and consistent execution.
           </p>
 
           <!-- Hidden extra story unlocked when someone clicks "Read More" -->
           <div class="more-story" id="moreStory">
             <p>
-              Beyond corporate and agency work, volunteering and social entrepreneurship shaped who I am. I co-founded <strong>Proborton</strong> to empower underprivileged women with sustainable skills, founded <strong>Menstrual Facts</strong> to tackle period poverty, and advise <strong>Nobojagoron</strong> on youth empowerment. Both Menstrual Facts and Nobojagoron won the <strong>BYLC Scale Up Fund</strong> (Tk 50,000 each).
+              My social-impact experience includes co-founding <strong>Proborton</strong>, an initiative focused on helping underprivileged women build sustainable skills; founding <strong>Menstrual Facts</strong>, which addresses period poverty and menstrual-health awareness; and advising <strong>Nobojagoron</strong>, a youth-empowerment project. Menstrual Facts and Nobojagoron each received a <strong>BDT 50,000 BYLC Scale Up Fund award</strong>.
             </p>
             <p>
-              Looking ahead, my clear vision is to pursue a <strong>Master's programme in Malaysia</strong> to sharpen my global perspective and keep building projects that create lasting value.
+              I am now developing my marketing knowledge through postgraduate study at IIUM. My wider interests include entrepreneurship, emerging technology and responsible innovation. I value integrity, curiosity and purposeful work that creates practical benefits for people and communities.
             </p>
           </div>
 
@@ -1485,21 +1488,15 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
           <h3>Find Me Online</h3>
           <ul class="social-list">
             <li>
-              <a class="social-link" href="https://www.linkedin.com/in/kmabdullah211/" target="_blank" rel="noopener">
-                <span>LinkedIn</span><span>→</span>
-              </a>
-            </li>
-            <li>
-              <a class="social-link" href="https://wa.me/8801871083386" target="_blank" rel="noopener">
-                <span>WhatsApp</span><span>→</span>
+              <a class="social-link" href="https://www.linkedin.com/in/kmabdullah211/" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span><span aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a class="social-link" href="mailto:kmabdullah211@gmail.com">
-                <span>Email</span><span>→</span>
+                <span>Professional email</span><span aria-hidden="true">→</span>
               </a>
             </li>
-            <!-- OPTIONAL: Add Facebook, Instagram, or Portfolio Deck below by copying one <li> line! -->
           </ul>
         </aside>
       </div>
@@ -1511,7 +1508,7 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
         <div class="section-head">
           <span class="eyebrow">What I Do</span>
           <h2>Where strategy meets human connection.</h2>
-          <p>Four areas I bring hands-on experience to,whether growing a brand, guiding students, or launching a social initiative.</p>
+          <p>Four connected areas where I apply practical experience: understanding markets, communicating value, supporting people and developing initiatives.</p>
         </div>
 
         <div class="pillars-grid">
@@ -1539,13 +1536,45 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
       </div>
     </section>
 
+    <section id="interests" class="section-sand">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Areas of Curiosity</span>
+          <h2>Ideas I'm exploring.</h2>
+          <p>My academic interests and professional curiosity sit at the intersection of people, markets, business and emerging technology.</p>
+        </div>
+        <div class="interest-grid">
+          <article class="interest-card">
+            <span class="interest-number">01 / MARKETING</span>
+            <h3>Strategy &amp; consumer behaviour</h3>
+            <p>Understanding customer needs, decision-making and how brands build lasting relationships.</p>
+          </article>
+          <article class="interest-card">
+            <span class="interest-number">02 / DIGITAL</span>
+            <h3>Digital innovation &amp; AI</h3>
+            <p>Exploring how digital platforms, data and AI can improve marketing and business decisions.</p>
+          </article>
+          <article class="interest-card">
+            <span class="interest-number">03 / BUSINESS</span>
+            <h3>Entrepreneurship &amp; products</h3>
+            <p>Turning useful ideas into sustainable services, ventures and better customer experiences.</p>
+          </article>
+          <article class="interest-card">
+            <span class="interest-number">04 / IMPACT</span>
+            <h3>Youth development &amp; social impact</h3>
+            <p>Supporting learning, opportunity and practical solutions to community challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- 6. MY WORKS, VENTURES & AWARDS (With Category Filter + Optional Visual Proofs!) -->
     <section id="works" class="section-sand">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Portfolio &amp; Visual Proofs</span>
           <h2>My Work, Ventures &amp; Wins.</h2>
-          <p>Filter by category below. Click any uploaded proof photo to view it full-screen.</p>
+          <p>Explore selected experience, ventures and recognitions. Project photographs and supporting evidence can be added as they are organised.</p>
         </div>
 
         <!-- Category Filter Tabs -->
@@ -1565,7 +1594,7 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
               <span class="work-date">Feb 2022 – Dec 2024 • Chattogram</span>
             </div>
             <h3>Bangladesh Youth Leadership Center (BYLC)</h3>
-            <p class="work-org"><a href="https://bylc.org" target="_blank" rel="noopener">bylc.org ↗</a> , Country's first leadership training institute</p>
+            <p class="work-org"><a href="https://bylc.org" target="_blank" rel="noopener">bylc.org ↗</a>, Country's first leadership training institute</p>
 
             <ul class="role-timeline">
               <li>Project Lead, Marketing &amp; Admission (Nov–Dec 2024)</li>
@@ -1577,26 +1606,26 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
 
             <ul class="work-bullets">
               <li>Executed full promotional campaigns for <strong>7 signature programmes</strong> (BBLT &amp; BBLTJ), reaching <strong>3,000+ targeted applicants</strong> across 25+ schools, 3+ madrassas, 5+ colleges &amp; 6+ universities.</li>
-              <li>Led workshops, classroom presentations, and booths,engaging <strong>4,000+ school students</strong> and <strong>500+ guardians</strong> (1,500+ applicant target).</li>
-              <li>Managed <strong>50+ Campus Ambassadors</strong> across 7+ programmes and 6 skill workshops; interviewed 50+ CA candidates and handled 20+ full admissions.</li>
-              <li>Facilitated <strong>23 Madrasa</strong> and <strong>4+ Bengali-medium BBLTJ</strong> participants using experiential leadership methodology; wrote 2 PRs, 10+ content pieces, 5+ copywritings &amp; 100+ cold emails.</li>
+              <li>Led workshops, classroom presentations and outreach booths, engaging <strong>4,000+ school students</strong> and <strong>500+ guardians</strong> against a 1,500+ applicant target.</li>
+              <li>Managed <strong>50+ campus ambassadors</strong> across 7+ programmes and 6 skills workshops; interviewed 50+ candidates and supported 20+ admissions.</li>
+              <li>Facilitated learning for <strong>23 madrasa participants</strong> and <strong>4+ Bengali-medium BBLTJ participants</strong> using experiential methods. Produced 2 press releases, 10+ content pieces, 5+ copywriting assets and 100+ cold emails.</li>
             </ul>
 
             <!-- VISUAL PROOFS (Add photos in images/ folder, OR delete any <button> you don't need!) -->
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs (Click to Zoom)</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/bylc-1.jpg" data-label="images/bylc-1.jpg" data-caption="BYLC , Campaign / School Workshop">
-                  <img src="images/bylc-1.jpg" alt="BYLC school workshop visual proof" />
+                <button class="proof-item" type="button" data-full="images/bylc-1.jpg" data-label="images/bylc-1.jpg" data-caption="BYLC, Campaign / School Workshop">
+                  <img loading="lazy" decoding="async" src="images/bylc-1.jpg" alt="BYLC school workshop visual proof" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/bylc-2.jpg" data-label="images/bylc-2.jpg" data-caption="BYLC , Leadership Facilitation Session">
-                  <img src="images/bylc-2.jpg" alt="BYLC leadership facilitation visual proof" />
+                <button class="proof-item" type="button" data-full="images/bylc-2.jpg" data-label="images/bylc-2.jpg" data-caption="BYLC, Leadership Facilitation Session">
+                  <img loading="lazy" decoding="async" src="images/bylc-2.jpg" alt="BYLC leadership facilitation visual proof" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/bylc-3.jpg" data-label="images/bylc-3.jpg" data-caption="BYLC , Campus Ambassador Team">
-                  <img src="images/bylc-3.jpg" alt="BYLC campus ambassador team photo" />
+                <button class="proof-item" type="button" data-full="images/bylc-3.jpg" data-label="images/bylc-3.jpg" data-caption="BYLC, Campus Ambassador Team">
+                  <img loading="lazy" decoding="async" src="images/bylc-3.jpg" alt="BYLC campus ambassador team photo" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/bylc-4.jpg" data-label="images/bylc-4.jpg" data-caption="BYLC , Certificate / Event Highlight">
-                  <img src="images/bylc-4.jpg" alt="BYLC certificate or event highlight" />
+                <button class="proof-item" type="button" data-full="images/bylc-4.jpg" data-label="images/bylc-4.jpg" data-caption="BYLC, Certificate / Event Highlight">
+                  <img loading="lazy" decoding="async" src="images/bylc-4.jpg" alt="BYLC certificate or event highlight" />
                 </button>
               </div>
             </div>
@@ -1612,19 +1641,19 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-org"><a href="https://careerhub.brac.net/" target="_blank" rel="noopener">Career Hub Powered by BRAC ↗</a></p>
             <ul class="work-bullets">
               <li>Conducted market research generating <strong>6+ new markets</strong>.</li>
-              <li>Supported communication with <strong>2,000+ telecommunications</strong> outreach calls.</li>
-              <li>Delivered <strong>80+ CV/resume reviews</strong> and <strong>260+ career counseling</strong> sessions.</li>
+              <li>Supported outreach through <strong>2,000+ telephone calls</strong>.</li>
+              <li>Delivered <strong>80+ CV reviews</strong> and <strong>260+ career counselling sessions</strong>.</li>
               <li>Organized and promoted <strong>7+ job readiness programmes</strong>.</li>
             </ul>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/brac-1.jpg" data-label="images/brac-1.jpg" data-caption="Career Hub by BRAC , Career Counseling">
-                  <img src="images/brac-1.jpg" alt="BRAC Career Hub proof 1" />
+                <button class="proof-item" type="button" data-full="images/brac-1.jpg" data-label="images/brac-1.jpg" data-caption="Career Hub by BRAC, Career Counseling">
+                  <img loading="lazy" decoding="async" src="images/brac-1.jpg" alt="BRAC Career Hub proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/brac-2.jpg" data-label="images/brac-2.jpg" data-caption="Career Hub by BRAC , Job Readiness Programme">
-                  <img src="images/brac-2.jpg" alt="BRAC Career Hub proof 2" />
+                <button class="proof-item" type="button" data-full="images/brac-2.jpg" data-label="images/brac-2.jpg" data-caption="Career Hub by BRAC, Job Readiness Programme">
+                  <img loading="lazy" decoding="async" src="images/brac-2.jpg" alt="BRAC Career Hub proof 2" />
                 </button>
               </div>
             </div>
@@ -1638,21 +1667,21 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             </div>
             <h3>Intern, Social Media Management</h3>
             <!-- TODO: Replace with Corporate Ask's real LinkedIn/website URL when ready -->
-            <p class="work-org">Corporate Ask , Resume &amp; Career Consultancy Pioneer</p>
+            <p class="work-org">Corporate Ask, Resume &amp; Career Consultancy Pioneer</p>
             <ul class="work-bullets">
-              <li>Managed social media (especially <strong>LinkedIn</strong>) solo and grew <strong>800+ new followers</strong>.</li>
-              <li>Wrote <strong>200+ caption-writing contents</strong>.</li>
+              <li>Managed social media, particularly <strong>LinkedIn</strong>, independently and grew the audience by <strong>800+ followers</strong>.</li>
+              <li>Wrote <strong>200+ social media captions</strong>.</li>
               <li>Created <strong>20+ visual graphics</strong> for brand engagement.</li>
             </ul>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/corporateask-1.jpg" data-label="images/corporateask-1.jpg" data-caption="Corporate Ask , LinkedIn Growth Analytics">
-                  <img src="images/corporateask-1.jpg" alt="Corporate Ask LinkedIn proof 1" />
+                <button class="proof-item" type="button" data-full="images/corporateask-1.jpg" data-label="images/corporateask-1.jpg" data-caption="Corporate Ask, LinkedIn Growth Analytics">
+                  <img loading="lazy" decoding="async" src="images/corporateask-1.jpg" alt="Corporate Ask LinkedIn proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/corporateask-2.jpg" data-label="images/corporateask-2.jpg" data-caption="Corporate Ask , Designed Graphic / Post">
-                  <img src="images/corporateask-2.jpg" alt="Corporate Ask graphic proof 2" />
+                <button class="proof-item" type="button" data-full="images/corporateask-2.jpg" data-label="images/corporateask-2.jpg" data-caption="Corporate Ask, Designed Graphic / Post">
+                  <img loading="lazy" decoding="async" src="images/corporateask-2.jpg" alt="Corporate Ask graphic proof 2" />
                 </button>
               </div>
             </div>
@@ -1665,20 +1694,20 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
               <span class="work-date">Feb 2023 – May 2023 • Chattogram</span>
             </div>
             <h3>Marketing Executive Intern</h3>
-            <p class="work-org"><a href="https://wincept.com.bd/" target="_blank" rel="noopener">Wincept , Digital Marketing Agency ↗</a></p>
+            <p class="work-org"><a href="https://wincept.com.bd/" target="_blank" rel="noopener">Wincept, Digital Marketing Agency ↗</a></p>
             <ul class="work-bullets">
-              <li>Built <strong>5+ B2B relations</strong> out of <strong>20+ fabric brands</strong> pitched.</li>
-              <li>Visited <strong>30+ clients physically</strong> and converted <strong>10 clients</strong> into business relationships.</li>
+              <li>Built <strong>5+ B2B relationships</strong> after pitching <strong>20+ fabric brands</strong>.</li>
+              <li>Conducted <strong>30+ in-person client visits</strong> and converted <strong>10 clients</strong> into business relationships.</li>
             </ul>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/wincept-1.jpg" data-label="images/wincept-1.jpg" data-caption="Wincept , Field Visit / B2B Meeting">
-                  <img src="images/wincept-1.jpg" alt="Wincept proof 1" />
+                <button class="proof-item" type="button" data-full="images/wincept-1.jpg" data-label="images/wincept-1.jpg" data-caption="Wincept, Field Visit / B2B Meeting">
+                  <img loading="lazy" decoding="async" src="images/wincept-1.jpg" alt="Wincept proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/wincept-2.jpg" data-label="images/wincept-2.jpg" data-caption="Wincept , Certificate / Team">
-                  <img src="images/wincept-2.jpg" alt="Wincept proof 2" />
+                <button class="proof-item" type="button" data-full="images/wincept-2.jpg" data-label="images/wincept-2.jpg" data-caption="Wincept, Certificate / Team">
+                  <img loading="lazy" decoding="async" src="images/wincept-2.jpg" alt="Wincept proof 2" />
                 </button>
               </div>
             </div>
@@ -1694,17 +1723,17 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-org"><a href="https://sjiblbd.com/" target="_blank" rel="noopener">Shahjalal Islami Bank Limited ↗</a></p>
             <ul class="work-bullets">
               <li>Cross-checked <strong>1,500+ clients' documents</strong> for final loan transaction submissions.</li>
-              <li>Provided professional client support across <strong>400+ telecommunications</strong>.</li>
+              <li>Handled <strong>400+ client telephone interactions</strong>.</li>
             </ul>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/sjibl-1.jpg" data-label="images/sjibl-1.jpg" data-caption="Shahjalal Islami Bank , Internship Proof">
-                  <img src="images/sjibl-1.jpg" alt="SJIBL internship proof 1" />
+                <button class="proof-item" type="button" data-full="images/sjibl-1.jpg" data-label="images/sjibl-1.jpg" data-caption="Shahjalal Islami Bank, Internship Proof">
+                  <img loading="lazy" decoding="async" src="images/sjibl-1.jpg" alt="SJIBL internship proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/sjibl-2.jpg" data-label="images/sjibl-2.jpg" data-caption="Shahjalal Islami Bank , Certificate">
-                  <img src="images/sjibl-2.jpg" alt="SJIBL certificate proof 2" />
+                <button class="proof-item" type="button" data-full="images/sjibl-2.jpg" data-label="images/sjibl-2.jpg" data-caption="Shahjalal Islami Bank, Certificate">
+                  <img loading="lazy" decoding="async" src="images/sjibl-2.jpg" alt="SJIBL certificate proof 2" />
                 </button>
               </div>
             </div>
@@ -1716,19 +1745,19 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
               <span class="tag">Venture • Leadership</span>
               <span class="work-date">Nov 2024 – Present</span>
             </div>
-            <h3>Co-founder , Finance &amp; Strategic Lead</h3>
+            <h3>Co-founder, Finance &amp; Strategic Lead</h3>
             <!-- TODO: Add Proborton's real social link when ready -->
             <p class="work-org">Proborton</p>
             <p class="work-summary">A social venture empowering underprivileged women through sustainable skills toward long-term financial independence.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/proborton-1.jpg" data-label="images/proborton-1.jpg" data-caption="Proborton , Community Workshop">
-                  <img src="images/proborton-1.jpg" alt="Proborton proof 1" />
+                <button class="proof-item" type="button" data-full="images/proborton-1.jpg" data-label="images/proborton-1.jpg" data-caption="Proborton, Community Workshop">
+                  <img loading="lazy" decoding="async" src="images/proborton-1.jpg" alt="Proborton proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/proborton-2.jpg" data-label="images/proborton-2.jpg" data-caption="Proborton , Team &amp; Impact">
-                  <img src="images/proborton-2.jpg" alt="Proborton proof 2" />
+                <button class="proof-item" type="button" data-full="images/proborton-2.jpg" data-label="images/proborton-2.jpg" data-caption="Proborton, Team &amp; Impact">
+                  <img loading="lazy" decoding="async" src="images/proborton-2.jpg" alt="Proborton proof 2" />
                 </button>
               </div>
             </div>
@@ -1746,13 +1775,13 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-summary">A BYLC LIA Scale Up Fund winning initiative combating period poverty and promoting female hygiene awareness in Bangladesh.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/menstrualfacts-1.jpg" data-label="images/menstrualfacts-1.jpg" data-caption="Menstrual Facts , Awareness Session">
-                  <img src="images/menstrualfacts-1.jpg" alt="Menstrual Facts proof 1" />
+                <button class="proof-item" type="button" data-full="images/menstrualfacts-1.jpg" data-label="images/menstrualfacts-1.jpg" data-caption="Menstrual Facts, Awareness Session">
+                  <img loading="lazy" decoding="async" src="images/menstrualfacts-1.jpg" alt="Menstrual Facts proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/menstrualfacts-2.jpg" data-label="images/menstrualfacts-2.jpg" data-caption="Menstrual Facts , Grant &amp; Impact">
-                  <img src="images/menstrualfacts-2.jpg" alt="Menstrual Facts proof 2" />
+                <button class="proof-item" type="button" data-full="images/menstrualfacts-2.jpg" data-label="images/menstrualfacts-2.jpg" data-caption="Menstrual Facts, Grant &amp; Impact">
+                  <img loading="lazy" decoding="async" src="images/menstrualfacts-2.jpg" alt="Menstrual Facts proof 2" />
                 </button>
               </div>
             </div>
@@ -1770,13 +1799,13 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-summary">A BYLC LIA Scale Up Fund winning project driving youth empowerment across Bangladesh.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/nobojagoron-1.jpg" data-label="images/nobojagoron-1.jpg" data-caption="Nobojagoron , Youth Empowerment Session">
-                  <img src="images/nobojagoron-1.jpg" alt="Nobojagoron proof 1" />
+                <button class="proof-item" type="button" data-full="images/nobojagoron-1.jpg" data-label="images/nobojagoron-1.jpg" data-caption="Nobojagoron, Youth Empowerment Session">
+                  <img loading="lazy" decoding="async" src="images/nobojagoron-1.jpg" alt="Nobojagoron proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/nobojagoron-2.jpg" data-label="images/nobojagoron-2.jpg" data-caption="Nobojagoron , Event Photo">
-                  <img src="images/nobojagoron-2.jpg" alt="Nobojagoron proof 2" />
+                <button class="proof-item" type="button" data-full="images/nobojagoron-2.jpg" data-label="images/nobojagoron-2.jpg" data-caption="Nobojagoron, Event Photo">
+                  <img loading="lazy" decoding="async" src="images/nobojagoron-2.jpg" alt="Nobojagoron proof 2" />
                 </button>
               </div>
             </div>
@@ -1793,13 +1822,13 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-summary">Worked on promoting peace, reducing extremism, and protecting adolescents through mentorship and operations.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/surge-1.jpg" data-label="images/surge-1.jpg" data-caption="SURGE Bangladesh , Workshop &amp; Mentoring">
-                  <img src="images/surge-1.jpg" alt="SURGE Bangladesh proof 1" />
+                <button class="proof-item" type="button" data-full="images/surge-1.jpg" data-label="images/surge-1.jpg" data-caption="SURGE Bangladesh, Workshop &amp; Mentoring">
+                  <img loading="lazy" decoding="async" src="images/surge-1.jpg" alt="SURGE Bangladesh proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/surge-2.jpg" data-label="images/surge-2.jpg" data-caption="SURGE Bangladesh , Operations / Certificate">
-                  <img src="images/surge-2.jpg" alt="SURGE Bangladesh proof 2" />
+                <button class="proof-item" type="button" data-full="images/surge-2.jpg" data-label="images/surge-2.jpg" data-caption="SURGE Bangladesh, Operations / Certificate">
+                  <img loading="lazy" decoding="async" src="images/surge-2.jpg" alt="SURGE Bangladesh proof 2" />
                 </button>
               </div>
             </div>
@@ -1816,10 +1845,10 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-summary">Served in one of Bangladesh's most prestigious Campus Ambassador programmes (2021) and as an Organizer for the BYLC Graduate Network (2022–2023).</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
                 <button class="proof-item" type="button" data-full="images/bgn-1.jpg" data-label="images/bgn-1.jpg" data-caption="BYLC Campus Ambassador &amp; BGN Moment">
-                  <img src="images/bgn-1.jpg" alt="BYLC CA and BGN proof 1" />
+                  <img loading="lazy" decoding="async" src="images/bgn-1.jpg" alt="BYLC CA and BGN proof 1" />
                 </button>
               </div>
             </div>
@@ -1836,13 +1865,13 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-summary">Six years of grassroots service giving Bangladeshi youth a voice and platform to contribute to nation building.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/vbd-1.jpg" data-label="images/vbd-1.jpg" data-caption="VBD , Community Service Activity">
-                  <img src="images/vbd-1.jpg" alt="VBD proof 1" />
+                <button class="proof-item" type="button" data-full="images/vbd-1.jpg" data-label="images/vbd-1.jpg" data-caption="VBD, Community Service Activity">
+                  <img loading="lazy" decoding="async" src="images/vbd-1.jpg" alt="VBD proof 1" />
                 </button>
-                <button class="proof-item" type="button" data-full="images/vbd-2.jpg" data-label="images/vbd-2.jpg" data-caption="VBD , Representative Recognition">
-                  <img src="images/vbd-2.jpg" alt="VBD proof 2" />
+                <button class="proof-item" type="button" data-full="images/vbd-2.jpg" data-label="images/vbd-2.jpg" data-caption="VBD, Representative Recognition">
+                  <img loading="lazy" decoding="async" src="images/vbd-2.jpg" alt="VBD proof 2" />
                 </button>
               </div>
             </div>
@@ -1854,15 +1883,15 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
               <span class="tag">🏆 Award</span>
               <span class="work-date">September 2024</span>
             </div>
-            <h3>BYLC Scale Up Fund Winner , Nobojagoron</h3>
+            <h3>BYLC Scale Up Fund Winner, Nobojagoron</h3>
             <p class="work-org">Grant Worth Tk 50,000</p>
             <p class="work-summary">Awarded BYLC Scale Up Fund grant for project "Nobojagoron" promoting youth empowerment.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/award-nobojagoron-1.jpg" data-label="images/award-nobojagoron-1.jpg" data-caption="BYLC Scale Up Fund , Nobojagoron Award">
-                  <img src="images/award-nobojagoron-1.jpg" alt="Nobojagoron award proof" />
+                <button class="proof-item" type="button" data-full="images/award-nobojagoron-1.jpg" data-label="images/award-nobojagoron-1.jpg" data-caption="BYLC Scale Up Fund, Nobojagoron Award">
+                  <img loading="lazy" decoding="async" src="images/award-nobojagoron-1.jpg" alt="Nobojagoron award proof" />
                 </button>
               </div>
             </div>
@@ -1874,15 +1903,15 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
               <span class="tag">🏆 Award</span>
               <span class="work-date">February 2024</span>
             </div>
-            <h3>BYLC Scale Up Fund Winner , Menstrual Facts</h3>
+            <h3>BYLC Scale Up Fund Winner, Menstrual Facts</h3>
             <p class="work-org">Grant Worth Tk 50,000</p>
             <p class="work-summary">Awarded BYLC Scale Up Fund grant for project "Menstrual Facts" promoting female hygiene awareness.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/award-menstrual-1.jpg" data-label="images/award-menstrual-1.jpg" data-caption="BYLC Scale Up Fund , Menstrual Facts Award">
-                  <img src="images/award-menstrual-1.jpg" alt="Menstrual Facts award proof" />
+                <button class="proof-item" type="button" data-full="images/award-menstrual-1.jpg" data-label="images/award-menstrual-1.jpg" data-caption="BYLC Scale Up Fund, Menstrual Facts Award">
+                  <img loading="lazy" decoding="async" src="images/award-menstrual-1.jpg" alt="Menstrual Facts award proof" />
                 </button>
               </div>
             </div>
@@ -1899,10 +1928,10 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             <p class="work-summary">Article selected for publication on the necessity of extracurricular activities after competing with 80+ students.</p>
 
             <div class="proof-section">
-              <div class="proof-label">Visual Proofs</div>
+              <div class="proof-label">Project evidence</div>
               <div class="proof-gallery">
-                <button class="proof-item" type="button" data-full="images/award-magazine-1.jpg" data-label="images/award-magazine-1.jpg" data-caption="University Magazine , Published Article">
-                  <img src="images/award-magazine-1.jpg" alt="University magazine feature proof" />
+                <button class="proof-item" type="button" data-full="images/award-magazine-1.jpg" data-label="images/award-magazine-1.jpg" data-caption="University Magazine, Published Article">
+                  <img loading="lazy" decoding="async" src="images/award-magazine-1.jpg" alt="University magazine feature proof" />
                 </button>
               </div>
             </div>
@@ -1924,22 +1953,28 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
         <div class="edu-grid">
           <div class="timeline">
             <div class="edu-item">
-  <div>
-    <h4>Post Graduate Diploma (PGD) in Marketing and Branding Management (Passed With 92%) </h4>
-    <p>[Bangladesh Institute of Management Studies]</p>
-  </div>
-  <span class="edu-year">March - October 2026</span>
-</div>
-            <div class="edu-item">
               <div>
-                <h4>BBA in Marketing (CGPA 3.18 / 4.00)</h4>
-                <p>National University , Govt. College of Commerce, Chittagong (Passing Year: 2023)</p>
+                <h4>MSc in Marketing</h4>
+                <p>International Islamic University Malaysia (IIUM), Gombak, Malaysia</p>
               </div>
-              <span class="edu-year">2019 – 2025</span>
+              <span class="edu-year">In progress</span>
             </div>
             <div class="edu-item">
               <div>
-                <h4>Innovation Cohort , Startup Development</h4>
+                <h4>Postgraduate Diploma (PGD) in Marketing &amp; Branding Management</h4>
+                <p>BiMS, Bangladesh • Graduated with 92%</p>
+              </div>
+              <span class="edu-year">March – October 2026</span>
+            </div>
+            <div class="edu-item">
+              <div>
+                <h4>BBA in Marketing (CGPA 3.18 / 4.00)</h4>
+                <p>National University • Government College of Commerce, Chattogram</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div>
+                <h4>Innovation Cohort, Startup Development</h4>
                 <p><a href="https://uihp.org" target="_blank" rel="noopener">University Innovation Hub, University of Chittagong ↗</a></p>
               </div>
               <span class="edu-year">Apr – Jun 2025</span>
@@ -1953,7 +1988,7 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             </div>
             <div class="edu-item">
               <div>
-                <h4>Amra Notun Changemakers , SDGs</h4>
+                <h4>Amra Notun Changemakers, SDGs</h4>
                 <p><a href="https://brac.net/amra.notun.network/" target="_blank" rel="noopener">Amra Notun Network, BRAC ↗</a></p>
               </div>
               <span class="edu-year">2024 – 2025</span>
@@ -2026,8 +2061,8 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
               <h3>Languages</h3>
               <div class="chip-wrap">
                 <span class="chip">Bangla (Native)</span>
-                <span class="chip">English , Written (Advanced)</span>
-                <span class="chip">English , Speaking (Intermediate)</span>
+                <span class="chip">English, Written (Advanced)</span>
+                <span class="chip">English, Speaking (Intermediate)</span>
               </div>
             </div>
           </aside>
@@ -2035,45 +2070,7 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
       </div>
     </section>
 
-    <!-- 8. REFERENCES / MENTORS (No private phone numbers published!) -->
-    <section id="references" class="section-sand">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">References &amp; Mentors</span>
-          <h2>People who've guided my journey.</h2>
-          <p>Contact details for formal verification are happily shared upon direct request to respect everyone's privacy.</p>
-        </div>
-        <div class="ref-grid">
-          <div class="ref-card">
-            <h3>Rubaiyat Fahim</h3>
-            <p class="ref-role">Former Directorate of Secondary and Higher Education, Bangladesh<br> Former Assistant Professor of Management, Govt. College of Commerce, Chittagong</p>
-            <span class="ref-note"><a href="mailto:rubaiyatfahim@hotmail.com" style="color: inherit;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Email Md. Ali Ashraf" style="vertical-align: middle;"><title>rubaiyatfahim@hotmail.com</title><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
-            </span>
-          </div>
-          <div class="ref-card">
-            <h3>Md. Ali Ashraf</h3>
-            <p class="ref-role">Regional Manager, BYLC<br> Former Co-founder, Lead Bangladesh</p>
-            <span class="ref-note"><a href="mailto:associateashraf@gmail.com" style="color: inherit;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Email Md. Ali Ashraf" style="vertical-align: middle;"><title>associateashraf@gmail.com</title><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
-            </span>
-          </div>
-          <div class="ref-card">
-            <h3>Niamat Ullah Al Galib</h3>
-            <p class="ref-role">Advocate, Supreme Court of Bangladesh<br> Legal Officer, BUP<br> CSP Fellow 2022 (US Dept. of State)</p>
-            <span class="ref-note"><a href="mailto:niamatullahbdt@gmail.com" style="color: inherit;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Email Md. Ali Ashraf" style="vertical-align: middle;"><title>niamatullahbdt@gmail.com</title><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. CONTACT SECTION -->
-    <style>
-  #contact .contact-grid { align-items: stretch; }
-  #contact .contact-box { display: flex; flex-direction: column; align-self: stretch; }
-  #contact .contact-box form { display: flex; flex-direction: column; flex: 1; }
-  #contact .contact-box form div:has(textarea) { display: flex; flex-direction: column; flex: 1; }
-  #contact .contact-box textarea { flex: 1; min-height: 180px; }
-</style>
+    <!-- 8. CONTACT SECTION -->
     <section id="contact">
       <div class="container contact-grid">
         <div>
@@ -2083,51 +2080,21 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
             Whether it's a marketing collaboration, youth workshop, graduate programme connection, or networking chat, I'd love to hear from you.
           </p>
 
-          <div class="contact-direct">
+          <div class="contact-direct" aria-label="Public contact details">
             <div class="direct-row">
               <div>
                 <strong>LinkedIn</strong>
-                <a href="https://www.linkedin.com/in/kmabdullah211/" target="_blank" rel="noopener">@kmabdullah211</a>
+                <a href="https://www.linkedin.com/in/kmabdullah211/" target="_blank" rel="noopener noreferrer">@kmabdullah211</a>
               </div>
-              
-              <a class="copy-btn" href="https://www.linkedin.com/in/kmabdullah211/" target="_blank" rel="noopener">Visit</a>
+              <a class="copy-btn" href="https://www.linkedin.com/in/kmabdullah211/" target="_blank" rel="noopener noreferrer">Visit</a>
             </div>
             <div class="direct-row">
-  <div>
-    <strong>Facebook</strong>
-    <a href="https://www.facebook.com/kmabdullah211" target="_blank" rel="noopener">@kmabdullah211</a>
-  </div>
-  <a class="copy-btn" href="https://www.facebook.com/kmabdullah211" target="_blank" rel="noopener">Visit</a>
-</div>
-            <div class="direct-row">
-  <div>
-    <strong>X (Twitter)</strong>
-    <a href="https://x.com/kmabdullah211" target="_blank" rel="noopener">@kmabdullah211</a>
-  </div>
-  <a class="copy-btn" href="https://x.com/kmabdullah211" target="_blank" rel="noopener">Visit</a>
-</div>
-            <div class="direct-row">
               <div>
-                <strong>Email</strong>
+                <strong>Professional email</strong>
                 <a href="mailto:kmabdullah211@gmail.com">kmabdullah211@gmail.com</a>
               </div>
               <button class="copy-btn" type="button" id="copyEmailBtn">Copy</button>
             </div>
-
-            <div class="direct-row">
-              <div>
-                <strong>WhatsApp</strong>
-                <a href="https://wa.me/8801871083386" target="_blank" rel="noopener">@kmabdullah211</a>
-              </div>
-              <a class="copy-btn" href="https://wa.me/8801871083386" target="_blank" rel="noopener">Chat</a>
-            </div>
-<div class="direct-row">
-  <div>
-    <strong>Telegram</strong>
-    <a href="https://t.me/kmabdullah211" target="_blank" rel="noopener">@kmabdullah211</a>
-  </div>
-  <a class="copy-btn" href="https://t.me/kmabdullah211" target="_blank" rel="noopener">Visit</a>
-</div>
           </div>
         </div>
 
@@ -2156,12 +2123,12 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
 
   <footer>
     <div class="container">
-      © <span id="year">2026</span> Kazi Md. Abdullah • Built by hand with HTML, CSS &amp; JavaScript in VS Code.
+      © <span id="year">2026</span> Kazi Md. Abdullah. All rights reserved.
     </div>
   </footer>
 
   <!-- LIGHTBOX POPUP (Shows any clicked proof photo big & clear) -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visual proof preview">
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project evidence preview" aria-hidden="true" tabindex="-1">
     <div class="lightbox-box">
       <img class="lightbox-img" id="lbImg" src="" alt="" />
       <div class="lightbox-bar">
@@ -2217,6 +2184,7 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
     function showProfileFallback() {
       profileImg.style.display = 'none';
       profileFallback.classList.add('show');
+      profileFallback.setAttribute('aria-hidden', 'false');
     }
     profileImg.addEventListener('error', showProfileFallback);
     if (profileImg.complete && profileImg.naturalWidth === 0) {
@@ -2252,55 +2220,93 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
       });
     });
 
-    // 6. Visual Proof Gallery: graceful placeholders + full-screen Lightbox viewer
+    // 6. Visual evidence galleries: show real images when present, otherwise one clean placeholder.
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lbImg');
     const lbCaption = document.getElementById('lbCaption');
     const lbCount = document.getElementById('lbCount');
     let currentGroup = [];
     let currentIndex = 0;
-
-    function openLightbox(group, index) {
-      currentGroup = group;
-      currentIndex = index;
-      updateLightbox();
-      lightbox.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      document.getElementById('lbClose').focus();
-    }
+    let lastFocusedElement = null;
 
     function updateLightbox() {
       const item = currentGroup[currentIndex];
       lbImg.src = item.dataset.full;
-      lbImg.alt = item.dataset.caption || 'Visual proof';
+      lbImg.alt = item.dataset.caption || 'Project evidence';
       lbCaption.textContent = item.dataset.caption || '';
       lbCount.textContent = `${currentIndex + 1} / ${currentGroup.length}`;
       const showArrows = currentGroup.length > 1;
-      document.getElementById('lbPrev').style.display = showArrows ? 'inline-block' : 'none';
-      document.getElementById('lbNext').style.display = showArrows ? 'inline-block' : 'none';
+      document.getElementById('lbPrev').hidden = !showArrows;
+      document.getElementById('lbNext').hidden = !showArrows;
+    }
+
+    function openLightbox(group, index) {
+      currentGroup = group;
+      currentIndex = index;
+      lastFocusedElement = document.activeElement;
+      updateLightbox();
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('lbClose').focus();
     }
 
     function closeLightbox() {
       lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
       document.body.style.overflow = '';
+      lbImg.removeAttribute('src');
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
     }
 
-    document.querySelectorAll('.proof-item').forEach(btn => {
-      const img = btn.querySelector('img');
-      const markMissing = () => btn.classList.add('is-missing');
-      img.addEventListener('error', markMissing);
-      if (img.complete && img.naturalWidth === 0) markMissing();
+    function initialiseProofGallery(gallery) {
+      const items = Array.from(gallery.querySelectorAll('.proof-item'));
+      if (!items.length) return;
 
-      btn.addEventListener('click', () => {
-        if (btn.classList.contains('is-missing')) {
-          showToast(`Drop your photo at "${btn.dataset.label}" , or delete this slot in index.html!`);
+      const refresh = () => {
+        if (items.some(item => {
+          const image = item.querySelector('img');
+          return image && !image.complete;
+        })) return;
+
+        const readyItems = items.filter(item => {
+          const image = item.querySelector('img');
+          return image && image.naturalWidth > 0;
+        });
+
+        items.filter(item => !readyItems.includes(item)).forEach(item => item.remove());
+
+        if (!readyItems.length) {
+          const empty = document.createElement('div');
+          empty.className = 'proof-empty';
+          empty.setAttribute('role', 'note');
+          empty.innerHTML = '<span class="proof-empty-mark" aria-hidden="true">✦</span><span>Photo evidence for this project can be added here.</span>';
+          gallery.appendChild(empty);
           return;
         }
-        const gallery = btn.closest('.proof-gallery');
-        const readyItems = Array.from(gallery.querySelectorAll('.proof-item:not(.is-missing)'));
-        openLightbox(readyItems, readyItems.indexOf(btn));
+
+        readyItems.forEach((button, index) => {
+          button.setAttribute('aria-label', `View ${button.dataset.caption || 'project evidence'}`);
+          button.addEventListener('click', () => openLightbox(readyItems, index));
+        });
+      };
+
+      items.forEach(item => {
+        const image = item.querySelector('img');
+        if (!image) {
+          item.remove();
+          return;
+        }
+        image.addEventListener('load', refresh, { once: true });
+        image.addEventListener('error', refresh, { once: true });
       });
-    });
+
+      refresh();
+    }
+
+    document.querySelectorAll('.proof-gallery').forEach(initialiseProofGallery);
 
     document.getElementById('lbClose').addEventListener('click', closeLightbox);
     document.getElementById('lbPrev').addEventListener('click', () => {
@@ -2311,14 +2317,31 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
       currentIndex = (currentIndex + 1) % currentGroup.length;
       updateLightbox();
     });
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
+
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) closeLightbox();
     });
-    document.addEventListener('keydown', (e) => {
+
+    document.addEventListener('keydown', (event) => {
       if (!lightbox.classList.contains('open')) return;
-      if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowLeft' && currentGroup.length > 1) document.getElementById('lbPrev').click();
-      if (e.key === 'ArrowRight' && currentGroup.length > 1) document.getElementById('lbNext').click();
+      if (event.key === 'Escape') {
+        closeLightbox();
+      } else if (event.key === 'ArrowLeft' && currentGroup.length > 1) {
+        document.getElementById('lbPrev').click();
+      } else if (event.key === 'ArrowRight' && currentGroup.length > 1) {
+        document.getElementById('lbNext').click();
+      } else if (event.key === 'Tab') {
+        const focusable = Array.from(lightbox.querySelectorAll('button:not([hidden])'));
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
     });
 
     // 7. Copy Email button (works even when opened directly from your computer!)
@@ -2344,335 +2367,11 @@ I've heeded absolute experiences in Marketing, Promotion, Content, Planning, Com
       const name = document.getElementById('senderName').value.trim();
       const subject = document.getElementById('senderSubject').value.trim();
       const msg = document.getElementById('senderMsg').value.trim();
-      const body = `Hi Abdullah,%0D%0A%0D%0A${encodeURIComponent(msg)}%0D%0A%0D%0A, ${encodeURIComponent(name)}`;
-      window.location.href = `mailto:kmabdullah211@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      const body = `Hi Abdullah,\n\n${msg}\n\nBest regards,\n${name}`;
+      window.location.href = `mailto:kmabdullah211@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       showToast('Opening your email app!');
     });
   </script>
 
-<style>
-  :is(div, section, article, li, blockquote, figure, aside):has(a[href*="rubaiyatfahim"]):not(:has(a[href*="associateashraf"])):not(:has(a[href*="niamatullah"])),
-  :is(div, section, article, li, blockquote, figure, aside):has(a[href*="associateashraf"]):not(:has(a[href*="rubaiyatfahim"])):not(:has(a[href*="niamatullah"])),
-  :is(div, section, article, li, blockquote, figure, aside):has(a[href*="niamatullah"]):not(:has(a[href*="rubaiyatfahim"])):not(:has(a[href*="associateashraf"])) {
-    display: flex !important;
-    flex-direction: column !important;
-    flex-grow: 1 !important;
-    align-self: stretch !important;
-  }
-
-  :is(p, span, div):has(> a[href*="rubaiyatfahim"]):not(:has(h1, h2, h3, h4, h5, h6, strong, p)),
-  :is(p, span, div):has(> a[href*="associateashraf"]):not(:has(h1, h2, h3, h4, h5, h6, strong, p)),
-  :is(p, span, div):has(> a[href*="niamatullah"]):not(:has(h1, h2, h3, h4, h5, h6, strong, p)) {
-    display: flex !important;
-    flex-direction: column !important;
-    flex-grow: 1 !important;
-    margin-top: auto !important;
-    margin-bottom: 0 !important;
-    padding-top: 16px !important;
-    width: 100% !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
-  }
-
-  a[href*="rubaiyatfahim"],
-  a[href*="associateashraf"],
-  a[href*="niamatullah"] {
-    display: flex !important;
-    width: fit-content !important;
-    align-items: center !important;
-    justify-content: center !important;
-    align-self: center !important;
-    margin: auto auto 0 auto !important;
-    padding: 4px !important;
-    flex-grow: 0 !important;
-  }
-</style>
-
-<script>
-(function () {
-  // Prevent the preview from opening another preview inside itself.
-  const params = new URLSearchParams(window.location.search);
-
-  if (params.has("view-preview")) {
-    window.addEventListener('message', (event) => {
-      if (event.data?.type !== 'portfolio-theme') return;
-      document.documentElement.dataset.theme = event.data.theme === 'dark' ? 'dark' : 'light';
-    });
-    return;
-  }
-
-  // Add preview controls.
-  
-  const style = document.createElement("style");
-
-  style.textContent = `
-    #view-toolbar {
-      position: relative;
-      z-index: 999999;
-
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-
-      padding: 3px;
-      margin-left: auto;
-      background: var(--preview-surface);
-      border: 1px solid var(--preview-border);
-      border-radius: 40px;
-      box-shadow: 0 4px 15px #00000012;
-      box-sizing: border-box;
-    }
-
-    #view-preview #view-toolbar {
-      position: fixed;
-      top: 14px;
-      right: 22px;
-      margin-left: 0;
-    }
-
-    #view-toolbar button {
-      width: 38px;
-      height: 38px;
-      min-width: 38px;
-      flex: 0 0 38px;
-      padding: 0;
-      margin: 0;
-
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
-      border: 1px solid var(--preview-button-border);
-      border-radius: 50%;
-      background: transparent;
-      color: var(--preview-ink);
-
-      cursor: pointer;
-      box-sizing: border-box;
-      line-height: 1;
-      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-    }
-
-    #view-toolbar button svg {
-      width: 18px;
-      height: 18px;
-      display: block;
-      flex-shrink: 0;
-    }
-
-    #view-toolbar button svg[hidden] {
-      display: none;
-    }
-
-    #view-toolbar button.active {
-      background: var(--preview-ink);
-      color: var(--preview-contrast);
-      border-color: var(--preview-ink);
-    }
-
-    #view-preview {
-      position: fixed;
-      inset: 0;
-      z-index: 999998;
-      display: none;
-      background: var(--preview-bg);
-      overflow: hidden;
-    }
-
-    #view-preview.open {
-      display: flex;
-      justify-content: center;
-    }
-
-    #view-preview iframe {
-      display: block;
-      border: 0;
-      background: var(--cream);
-      transform-origin: top center;
-      flex-shrink: 0;
-    }
-
-    #view-close {
-      position: fixed;
-      z-index: 1000000;
-      top: 12px;
-      left: 15px;
-      border: 0;
-      border-radius: 30px;
-      padding: 11px 18px;
-      background: var(--preview-ink);
-      color: var(--preview-contrast);
-      font-weight: 700;
-      cursor: pointer;
-    }
-  `;
-
-  document.head.appendChild(style);
-
-
-  const toolbar = document.createElement("div");
-  toolbar.id = "view-toolbar";
-
-  
-toolbar.innerHTML = `
-  <button id="device-preview-toggle" type="button"
-    title="Switch to Mobile View" aria-label="Switch to Mobile View" aria-pressed="false">
-    <svg class="device-icon device-icon-monitor" viewBox="0 0 24 24" width="21" height="21"
-      fill="none" stroke="currentColor" stroke-width="1.8"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
-      <rect x="2" y="3" width="20" height="14" rx="2"/>
-      <path d="M8 21h8M12 17v4"/>
-    </svg>
-    <svg class="device-icon device-icon-phone" viewBox="0 0 24 24" width="21" height="21"
-      fill="none" stroke="currentColor" stroke-width="1.8"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <rect x="6" y="2" width="12" height="20" rx="2"/>
-      <path d="M11 18h2"/>
-    </svg>
-  </button>
-
-  <button id="theme-toggle" type="button"
-    title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="false">
-    <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="21" height="21"
-      fill="none" stroke="currentColor" stroke-width="1.8"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3 6.7 6.7 0 0 0 21 12.8Z"/>
-    </svg>
-    <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="21" height="21"
-      fill="none" stroke="currentColor" stroke-width="1.8"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
-      <circle cx="12" cy="12" r="3.5"/>
-      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-    </svg>
-  </button>
-`;
-
-  const navActions = document.querySelector('.nav-actions');
-  navActions.appendChild(toolbar);
-
-  const preview = document.createElement("div");
-  preview.id = "view-preview";
-
-  preview.innerHTML = `
-    <iframe title="Portfolio device preview"></iframe>
-    <button id="view-close">✕ Close Preview</button>
-  `;
-
-  document.body.appendChild(preview);
-
-  const frame = preview.querySelector("iframe");
-  const deviceToggle = document.getElementById('device-preview-toggle');
-  const closeButton = document.getElementById("view-close");
-  const themeToggle = document.getElementById('theme-toggle');
-
-  const mobileBreakpoint = 900;
-  let currentMode = window.innerWidth <= mobileBreakpoint ? 'mobile' : 'desktop';
-  let currentWidth = currentMode === 'mobile' ? 390 : 1280;
-
-  function updateDeviceToggle() {
-    const nextMode = currentMode === 'desktop' ? 'mobile' : 'desktop';
-    const nextLabel = nextMode === 'mobile' ? 'Mobile View' : 'Desktop View';
-    const setIconVisibility = (icon, visible) => {
-      icon.toggleAttribute('hidden', !visible);
-      icon.setAttribute('aria-hidden', String(!visible));
-    };
-
-    deviceToggle.setAttribute('aria-label', `Switch to ${nextLabel}`);
-    deviceToggle.title = `Switch to ${nextLabel}`;
-    deviceToggle.setAttribute('aria-pressed', String(preview.classList.contains('open')));
-    deviceToggle.classList.toggle('active', preview.classList.contains('open'));
-    setIconVisibility(deviceToggle.querySelector('.device-icon-monitor'), nextMode === 'desktop');
-    setIconVisibility(deviceToggle.querySelector('.device-icon-phone'), nextMode === 'mobile');
-  }
-
-  function openPreview(mode) {
-    currentMode = mode;
-    const width = mode === 'mobile' ? 390 : 1280;
-    currentWidth = width;
-
-    const url = new URL(window.location.href);
-    url.searchParams.set("view-preview", "1");
-
-    frame.style.width = width + "px";
-    frame.src = url.toString();
-
-    preview.appendChild(toolbar);
-    preview.classList.add("open");
-
-    resizePreview();
-    updateDeviceToggle();
-  }
-
-  function resizePreview() {
-    if (!preview.classList.contains("open")) return;
-
-    const scale = Math.min(1, window.innerWidth / currentWidth);
-
-    frame.style.height = (window.innerHeight / scale) + "px";
-    frame.style.transform = `scale(${scale})`;
-  }
-
-  function getTheme() {
-    return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
-  }
-
-  function updateThemeToggle() {
-    const dark = getTheme() === 'dark';
-    const setIconVisibility = (icon, visible) => {
-      icon.toggleAttribute('hidden', !visible);
-      icon.setAttribute('aria-hidden', String(!visible));
-    };
-
-    themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-    themeToggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
-    themeToggle.setAttribute('aria-pressed', String(dark));
-    setIconVisibility(themeToggle.querySelector('.theme-icon-moon'), !dark);
-    setIconVisibility(themeToggle.querySelector('.theme-icon-sun'), dark);
-  }
-
-  themeToggle.addEventListener('click', () => {
-    const theme = getTheme() === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem('portfolio-theme', theme); } catch {}
-    if (frame.contentWindow) frame.contentWindow.postMessage({ type: 'portfolio-theme', theme }, '*');
-    updateThemeToggle();
-  });
-  updateThemeToggle();
-
-  deviceToggle.addEventListener('click', () => {
-    openPreview(currentMode === 'desktop' ? 'mobile' : 'desktop');
-  });
-
-  function closePreview() {
-    preview.classList.remove("open");
-    frame.src = "about:blank";
-    navActions.appendChild(toolbar);
-    currentMode = window.innerWidth <= mobileBreakpoint ? 'mobile' : 'desktop';
-    updateDeviceToggle();
-  }
-
-  closeButton.addEventListener("click", closePreview);
-
-  frame.addEventListener("load", () => {
-    try {
-      frame.contentWindow.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && preview.classList.contains("open")) closePreview();
-      });
-    } catch {
-      // The parent-page Escape handler remains available if frame access is restricted.
-    }
-  });
-
-  window.addEventListener("resize", resizePreview);
-
-  updateDeviceToggle();
-
-  window.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && preview.classList.contains("open")) closePreview();
-  }, true);
-
-})();
-</script>
 </body>
 </html>
